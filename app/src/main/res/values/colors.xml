@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uteq_verde_principal">#2E7D32</color>
+    <color name="uteq_verde_claro">#4CAF50</color>
+    <color name="uteq_dorado">#C5B31A</color>
+    <color name="texto_titulo">#333333</color>
+    <color name="texto_secundario">#555555</color>
+    <color name="enlace_azul">#3F51B5</color>
+    <color name="youtube_rojo">#FF0000</color>
+    <color name="divisor_gris">#E0E0E0</color>
+</resources>
